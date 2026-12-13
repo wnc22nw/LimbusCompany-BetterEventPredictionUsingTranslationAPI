@@ -1,1 +1,8 @@
-# LimbusCompany-BetterEventPredictionUsingTranslationAPI
+# 边狱公司-基于翻译接口所制作的更好的事件预测
+这是一个给中国玩家刷镜像迷宫时对于其中的事件选项提供更详细的结果预测，从而更方便的知道自己应该选择哪个选项，同时给EGO饰品名字处添加了标价，可以在选择EGO饰品时选出最优选项
+# 内含：
+1.事件预测
+2.EGO饰品标价
+3.卡包内含的关键饰品标注
+# BUG汇报
+bilibili主页：https://space.bilibili.com/2073312685
